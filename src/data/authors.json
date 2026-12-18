@@ -1,5 +1,5 @@
 {
-  "count": 36,
+  "count": 39,
   "faces": [
     {
       "src": "/images/authors/aneika-angus.jpg",
@@ -176,6 +176,21 @@
     {
       "src": "/images/authors/little_blue_letter_authors_37.jpg",
       "position": "center 25%"
+    },
+    {
+      "src": "/images/authors/romain-schumm.jpeg",
+      "position": "center",
+      "name": "Romain Schumm"
+    },
+    {
+      "src": "/images/authors/quinn-gordon.jpg",
+      "position": "center",
+      "name": "Quinn Gordon"
+    },
+    {
+      "src": "/images/authors/monique-pool.jpg",
+      "position": "center",
+      "name": "Monique Pool"
     }
   ]
 }
